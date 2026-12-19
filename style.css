@@ -1,6 +1,26 @@
-h1 {
-  font-size: clamp(1.75rem, 7vw, 2.5rem);
-  font-weight: bold;
-  margin: 20px 0;
+body {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: "Times New Roman", Times, serif;
+  margin: 0;
+  padding: 0;
 }
+
+h1 {
+  font-size: clamp(1.75rem, 6vw, 2rem);
+  font-weight: bold;
+  margin: 18px 0 14px;
+}
+
 /* hint: base64 rev */
+
+hr {
+  border: 0;
+  border-top: 1px solid #808080;
+  margin: 0 0 14px;
+}
+
+center {
+  font-size: 1rem;
+}
+

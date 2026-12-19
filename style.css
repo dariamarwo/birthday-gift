@@ -1,1 +1,6 @@
+h1 {
+  font-size: clamp(1.75rem, 7vw, 2.5rem);
+  font-weight: bold;
+  margin: 20px 0;
+}
 /* hint: base64 rev */
